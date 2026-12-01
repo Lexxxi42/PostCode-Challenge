@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Исходящая почта">
+  <rect width="64" height="64" rx="14" fill="#005BAA"/>
+  <g stroke="#ffffff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round">
+    <path d="M9 23h9"/>
+    <path d="M6 32h9"/>
+    <path d="M9 41h9"/>
+  </g>
+  <rect x="21" y="21" width="33" height="22" rx="3" fill="#ffffff"/>
+  <path d="M22.5 23.5 37.5 34 52.5 23.5" fill="none" stroke="#005BAA" stroke-width="2.6"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
